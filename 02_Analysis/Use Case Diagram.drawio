@@ -1,0 +1,67 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="_rP2FgJHIrDgLoWHYu8Z">
+    <mxGraphModel dx="854" dy="1598" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="JO9ykMFU3SumH8GL8EoR-93" parent="1" style="shape=rect;html=1;verticalAlign=top;fontStyle=1;whiteSpace=wrap;align=center;" value="Spotify Shared Listening Session" vertex="1">
+          <mxGeometry height="400" width="380" x="260" y="-10" as="geometry" />
+        </mxCell>
+        <mxCell id="JO9ykMFU3SumH8GL8EoR-105" edge="1" parent="1" source="JO9ykMFU3SumH8GL8EoR-94" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="JO9ykMFU3SumH8GL8EoR-97">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JO9ykMFU3SumH8GL8EoR-94" parent="1" style="shape=umlActor;html=1;verticalLabelPosition=bottom;verticalAlign=top;align=center;" value="Host" vertex="1">
+          <mxGeometry height="60" width="30" x="170" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="JO9ykMFU3SumH8GL8EoR-95" parent="1" style="shape=umlActor;html=1;verticalLabelPosition=bottom;verticalAlign=top;align=center;" value="Participants" vertex="1">
+          <mxGeometry height="60" width="30" x="690" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="JO9ykMFU3SumH8GL8EoR-97" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Start Shared&lt;div&gt;Listening Session&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="140" x="300" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="JO9ykMFU3SumH8GL8EoR-98" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Invite participants" vertex="1">
+          <mxGeometry height="70" width="140" x="300" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="JO9ykMFU3SumH8GL8EoR-99" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="View participant list" vertex="1">
+          <mxGeometry height="70" width="140" x="300" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="JO9ykMFU3SumH8GL8EoR-100" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="End Shared&lt;div&gt;Listening Session&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="140" x="300" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="JO9ykMFU3SumH8GL8EoR-102" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Leave shared session" vertex="1">
+          <mxGeometry height="70" width="140" x="460" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="JO9ykMFU3SumH8GL8EoR-106" edge="1" parent="1" source="JO9ykMFU3SumH8GL8EoR-94" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;" target="JO9ykMFU3SumH8GL8EoR-98">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="240" y="175" as="sourcePoint" />
+            <mxPoint x="340" y="110" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JO9ykMFU3SumH8GL8EoR-107" edge="1" parent="1" source="JO9ykMFU3SumH8GL8EoR-94" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;" target="JO9ykMFU3SumH8GL8EoR-99">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="290" y="225" as="sourcePoint" />
+            <mxPoint x="390" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JO9ykMFU3SumH8GL8EoR-108" edge="1" parent="1" source="JO9ykMFU3SumH8GL8EoR-94" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;" target="JO9ykMFU3SumH8GL8EoR-100">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="240" y="305" as="sourcePoint" />
+            <mxPoint x="340" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JO9ykMFU3SumH8GL8EoR-109" edge="1" parent="1" source="JO9ykMFU3SumH8GL8EoR-102" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.3333333333333333;entryDx=0;entryDy=0;endArrow=none;endFill=0;entryPerimeter=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="JO9ykMFU3SumH8GL8EoR-95">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="315" as="sourcePoint" />
+            <mxPoint x="750" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JO9ykMFU3SumH8GL8EoR-110" edge="1" parent="1" source="JO9ykMFU3SumH8GL8EoR-99" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.3333333333333333;entryDx=0;entryDy=0;endArrow=none;endFill=0;entryPerimeter=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="JO9ykMFU3SumH8GL8EoR-95">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="590" y="375" as="sourcePoint" />
+            <mxPoint x="690" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
