@@ -1,5 +1,7 @@
 # Spotify Shared Listening Session Enhancement
 
+<img width="662" height="491" alt="prototype_preview" src="https://github.com/user-attachments/assets/400cbbcb-9cd2-446a-ba17-4c2b0959059d" />
+
 ## Project Overview
 
 This project presents a Business Analysis proposal for enhancing Spotify with a **Shared Listening Session** feature. The enhancement enables multiple users to listen to the same playlist in real time through synchronized playback, creating a more engaging, interactions and collaborative music experience.
